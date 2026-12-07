@@ -11,7 +11,7 @@
 
 <p align="center">
   <img
-    src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&duration=2200&pause=900&color=E3B341&center=true&vCenter=true&width=620&height=50&lines=Jonaid+Aydi;Computer+Linguist;Building+small+tools+with+big+utility;Local+AI+%E2%80%A2+Privacy+%E2%80%A2+Automation;Self-hosted+when+possible.;Mangoki.de"
+    src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&duration=2200&pause=900&color=E3B341&center=true&vCenter=true&width=620&height=50&lines=Jonaid+Aydi;Natural Language Processing;Building+small+tools+with+big+utility;CLOUD9INE.IO;NEMOTION.IO;MANGOKI.DE;AYDI.LU"
     alt="Typing introduction"
   />
 </p>
@@ -93,7 +93,7 @@ I am especially interested in software that is fast, understandable, **self-host
 
 ---
 
-## 🧪 What I'm building
+## What I'm building
 
 ```text
 privacy/
@@ -119,9 +119,10 @@ mini-tools/
 
 Some of the things I'm experimenting with include:
 
+- Multimodal framing in text and images
+- Virtual Instruments
 - Image metadata inspection
-- QR utilities
-- ISBN & metadata lookup tools
+- QR utilities, ISBN & metadata lookup tools
 - Local AI workflows
 - Self-hosted services
 - Small automation utilities
@@ -175,6 +176,7 @@ Some of the things I'm experimenting with include:
 ## Find me
 
 <p align="center">
+  <a href="https://www.nemotion.io"><img src="https://img.shields.io/badge/nemotion.io-Visit%20my%20website-2ea043?style=for-the-badge&logo=firefoxbrowser&logoColor=white" alt="Website"></a>
   <a href="https://www.mangoki.de"><img src="https://img.shields.io/badge/mangoki.de-Visit%20my%20website-2ea043?style=for-the-badge&logo=firefoxbrowser&logoColor=white" alt="Website"></a>
 </p>
 
@@ -182,6 +184,6 @@ Some of the things I'm experimenting with include:
 
 <p align="center">
   <sub>
-    Build small. Keep it useful. Keep control of your data.
+    ~ Jonaid
   </sub>
 </p>
