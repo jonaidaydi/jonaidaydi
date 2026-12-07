@@ -1,7 +1,7 @@
 <p align="center">
   <a href="https://github.com/jonaidaydi">
     <img
-      src="./assets/greetings.svg"
+      src="./assets/greetings-sans.svg"
       width="620"
       height="95"
       alt="Multilingual greeting"
