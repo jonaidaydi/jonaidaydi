@@ -11,7 +11,7 @@
 
 <p align="center">
   <img
-    src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&duration=2200&pause=900&color=E3B341&center=true&vCenter=true&width=620&height=50&lines=Jonaid+Aydi;Natural Language Processing;Building+small+tools+with+big+utility;CLOUD9INE.IO;NEMOTION.IO;MANGOKI.DE;AYDI.LU"
+    src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&duration=2200&pause=900&color=E3B341&center=true&vCenter=true&width=620&height=50&lines=Jonaid+Aydi;Natural+Language+Processing;Building+small+tools+with+big+utility;CLOUD9INE.IO;NEMOTION.IO;MANGOKI.DE;AYDI.LU"
     alt="Typing introduction"
   />
 </p>
@@ -32,6 +32,7 @@
   />
 </p>
 
+<p align="center">
   <img
     height="165"
     src="https://github-readme-stats-five-sigma-99.vercel.app/api/top-langs/?username=jonaidaydi&layout=compact&theme=tokyonight&title_color=2ea043&hide_border=true&bg_color=00000000&langs_count=8"
